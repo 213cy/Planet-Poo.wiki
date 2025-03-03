@@ -91,7 +91,7 @@ inst
 
 ####4.	该函数的图例说明
 
-![Alt text](html/mapexample.png)
+![Alt text](https://raw.githubusercontent.com/213cy/Planet-Poo/refs/heads/master/html/mapexample.png)
 
 假设测试函数自动向你编写的控制函数输入了一个5行6列的地图，如上图所示.
 图中每个方块代表一个区域.
@@ -160,7 +160,7 @@ ___
 judgement(randi([1,8]))
 ```
 
-![Alt text](readme_01.png)
+![Alt text](https://raw.githubusercontent.com/213cy/Planet-Poo/refs/heads/master/html/readme_01.png)
 
  您得到的图将与上图类似
 
